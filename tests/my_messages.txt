@@ -1,0 +1,40 @@
+teach me backtracking from scratch | CONCEPT
+i dont get how recursion actually works | CONCEPT
+what even is a trie and why would i use one | CONCEPT
+can u break down how union find works | CONCEPT
+nudge me on 3sum, dont spoil it | HINT
+im stuck on coin change, one small clue pls | HINT
+what should i look at first for sliding window max, just a pointer | HINT
+give me a tiny push on valid parentheses | HINT
+next hint | NEXT_HINT
+i still dont get it, another hint please | NEXT_HINT
+ok one more clue | NEXT_HINT
+that hint didnt help, show me the next one | NEXT_HINT
+my code crashes on the last test case | DEBUG
+TLE on test 14, no idea why | DEBUG
+returns wrong answer for empty array | DEBUG
+getting index out of range inside my loop | DEBUG
+can u look over my solution and tell me if its clean | CODE_REVIEW
+is this the best way to write this function, here's my code | CODE_REVIEW
+review my binary search implementation | CODE_REVIEW
+any improvements for this class design | CODE_REVIEW
+how fast is quicksort in the worst case | COMPLEXITY
+is my approach o(n log n) or worse | COMPLEXITY
+whats the space cost of this dp table | COMPLEXITY
+what is the big o of this nested loop | COMPLEXITY
+what should i study next | NEXT_TOPIC
+im done with arrays, whats the next topic | NEXT_TOPIC
+where do i go after linked lists | NEXT_TOPIC
+which topic should i pick up now | NEXT_TOPIC
+how do i prepare dsa for placements in 2 months | STUDY_PLAN
+plan my week for dp practice | STUDY_PLAN
+make me a 30 day schedule for graphs | STUDY_PLAN
+give me a revision plan before my interview | STUDY_PLAN
+which topics am i weak in | WEAK_TOPICS
+where am i losing marks in dsa | WEAK_TOPICS
+show me my weakest areas | WEAK_TOPICS
+what should i improve based on my quiz results | WEAK_TOPICS
+whats the weather like today | GENERAL
+tell me a joke | GENERAL
+who made you | GENERAL
+how do i debug faster in general | GENERAL
