@@ -5,7 +5,8 @@ Learners study a topic, take an AI-generated quiz, solve problems in the browser
 
 **Stack:** React · Vite · TanStack Query · Tailwind CSS · Flask · SQLAlchemy · Socket.IO · Google Gemini · scikit-learn · Judge0 · TensorFlow.js
 
-<!-- Add screenshots here, e.g. ![Dashboard](docs/dashboard.png) -->
+### Dashboard
+![EduMentor Dashboard](frontend/dashboard/dashboard.png)
 
 ## Features
 
